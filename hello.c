@@ -1,8 +1,10 @@
 #include <stdio.h>
 int main(){
 printf("hi");
-    printf("Hello Git");
+int a=0;    
+printf("Hello Git");
     printf("second branch");
+
     return 0;
 }
 
